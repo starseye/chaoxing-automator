@@ -1,0 +1,21 @@
+﻿# 运行时生成，绝对不要提交
+profile/
+progress.json
+status.json
+blocked.json
+queue-report.json
+exam-result.json
+exam-questions.json
+exam-questions.txt
+exam-paper-dump.json
+exam-pending.json
+exam-answers.json
+exam-state.json
+window-bounds.json
+DONE.txt
+PAUSE
+FACE-ALERT.txt
+captcha/
+kb/
+*.log
+node_modules/
